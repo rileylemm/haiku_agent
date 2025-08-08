@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "haiku-perfectionist"
+version = "0.1.0"
+description = "Local CLI app that generates and self-corrects haiku using Ollama."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Haiku Perfectionist Authors" }
+]
+license = { text = "MIT" }
+dependencies = [
+  "requests>=2.28,<3.0"
+]
+
+[project.scripts]
+poetry-agent = "poetry_agent.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["poetry_agent"]
+
+[tool.setuptools.package-data]
+poetry_agent = [
+  "data/*.json",
+  "data/*.txt",
+] 

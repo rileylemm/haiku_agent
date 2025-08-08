@@ -1,0 +1,6 @@
+{
+  "winter": ["snow", "frost", "icicle", "blizzard", "sleet"],
+  "spring": ["blossom", "thaw", "bud", "cherry", "sprout"],
+  "summer": ["cicada", "humid", "monsoon", "sunflower", "heatwave"],
+  "autumn": ["harvest", "maple", "dusk", "crimson", "fog"]
+}
